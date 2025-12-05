@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Introducción a los Grafos</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div>
+          <h1>📊 Grafos</h1>
+          <p class="tagline">Blog Técnico — Estructuras de datos fundamentales</p>
+        </div>
+        <nav>
+          <a href="../index.html">Inicio</a>
+          <a href="post1.html">Introducción</a>
+          <a href="post2.html">Representación</a>
+          <a href="post3.html">Algoritmos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      <h1>🔗 Introducción a los Grafos: Nodos, Aristas y Tipos</h1>
+
+      <section class="post-content">
+        <h2>¿Qué es un grafo?</h2>
+        <p>Un <strong>grafo</strong> es una estructura de datos que representa relaciones entre objetos. Está formado por <strong>vértices</strong> (o <em>nodos</em>) y <strong>aristas</strong> (o <em>ejes</em>) que conectan pares de vértices.</p>
+        <p>Los grafos aparecen en todas partes: redes sociales, sistemas de transporte, páginas web interconectadas y mucho más.</p>
+
+        <h2>Conceptos clave</h2>
+        <ul>
+          <li><strong>Nodo / Vértice:</strong> entidad o punto en el grafo (ej: una ciudad, una persona).</li>
+          <li><strong>Arista / Eje:</strong> conexión entre dos nodos (ej: una carretera, una amistad).</li>
+          <li><strong>Grado:</strong> número de aristas incidentes en un vértice.</li>
+          <li><strong>Camino:</strong> secuencia de nodos conectados por aristas.</li>
+          <li><strong>Ciclo:</strong> camino que comienza y termina en el mismo nodo.</li>
+        </ul>
+
+        <h2>Tipos de grafos</h2>
+        <ul>
+          <li><strong>Grafos dirigidos (Digrafos):</strong> las aristas tienen dirección (u → v). Representa relaciones asimétricas.</li>
+          <li><strong>Grafos no dirigidos:</strong> las aristas no tienen dirección; la conexión es bidireccional (simétrica).</li>
+          <li><strong>Grafos ponderados:</strong> cada arista tiene un peso (por ejemplo, costo, distancia o tiempo).</li>
+          <li><strong>Grafos simples:</strong> sin lazos (aristas de un nodo a sí mismo) ni aristas múltiples entre dos nodos.</li>
+        </ul>
+
+        <h2>Ejemplo visual: Grafo No Dirigido</h2>
+        <p>A continuación, un diagrama de un grafo no dirigido con 5 nodos (A, B, C, D, E) y 5 aristas:</p>
+
+        <svg class="diagram" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg" aria-label="Grafo no dirigido con 5 nodos">
+          <!-- aristas -->
+          <line x1="80" y1="40" x2="200" y2="40" stroke="#6366f1" stroke-width="3" opacity="0.7"/>
+          <line x1="200" y1="40" x2="320" y2="40" stroke="#6366f1" stroke-width="3" opacity="0.7"/>
+          <line x1="80" y1="40" x2="140" y2="120" stroke="#ec4899" stroke-width="3" opacity="0.7"/>
+          <line x1="200" y1="40" x2="140" y2="120" stroke="#6366f1" stroke-width="3" opacity="0.7"/>
+          <line x1="200" y1="40" x2="260" y2="120" stroke="#ec4899" stroke-width="3" opacity="0.7"/>
+          <!-- nodos -->
+          <g font-size="14" font-weight="bold" text-anchor="middle">
+            <circle cx="80" cy="40" r="20" fill="#6366f1" opacity="0.9"/>
+            <text x="80" y="48" fill="#fff">A</text>
+            <circle cx="200" cy="40" r="20" fill="#6366f1" opacity="0.9"/>
+            <text x="200" y="48" fill="#fff">B</text>
+            <circle cx="320" cy="40" r="20" fill="#6366f1" opacity="0.9"/>
+            <text x="320" y="48" fill="#fff">C</text>
+            <circle cx="140" cy="120" r="20" fill="#ec4899" opacity="0.9"/>
+            <text x="140" y="128" fill="#fff">D</text>
+            <circle cx="260" cy="120" r="20" fill="#ec4899" opacity="0.9"/>
+            <text x="260" y="128" fill="#fff">E</text>
+          </g>
+        </svg>
+
+        <p><strong>Análisis del ejemplo:</strong></p>
+        <ul>
+          <li>Nodos: A, B, C, D, E (5 vértices)</li>
+          <li>Aristas: A-B, B-C, A-D, B-D, B-E (5 ejes)</li>
+          <li>Grados: A(2), B(4), C(1), D(2), E(1)</li>
+        </ul>
+
+      </section>
+
+      <footer style="margin-top:32px;padding-top:16px;border-top:1px solid var(--border)">
+        <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      </footer>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Blog Técnico — Grafos</p>
+      </div>
+    </footer>
+  </body>
+</html>

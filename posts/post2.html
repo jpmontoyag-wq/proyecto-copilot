@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Representación de Grafos</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div>
+          <h1>📊 Grafos</h1>
+          <p class="tagline">Blog Técnico — Estructuras de datos fundamentales</p>
+        </div>
+        <nav>
+          <a href="../index.html">Inicio</a>
+          <a href="post1.html">Introducción</a>
+          <a href="post2.html">Representación</a>
+          <a href="post3.html">Algoritmos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      <h1>💾 Representación de Grafos</h1>
+
+      <section class="post-content">
+        <p>En memoria, los grafos se representan comúnmente mediante <strong>lista de adyacencia</strong> o <strong>matriz de adyacencia</strong>. Cada representación tiene ventajas según la densidad del grafo y las operaciones requeridas.</p>
+
+        <h2>Lista de adyacencia</h2>
+        <p>Para cada vértice guardamos una lista (o conjunto) de sus vecinos. Es eficiente en espacio para grafos dispersos (sparse).</p>
+
+        <pre><code># Ejemplo (grafo no dirigido)
+G = {
+  'A': ['B','D'],
+  'B': ['A','C'],
+  'C': ['B'],
+  'D': ['A','E'],
+  'E': ['D']
+}
+        </code></pre>
+
+        <h2>Matriz de adyacencia</h2>
+        <p>Una matriz NxN donde la celda (i,j) indica si existe arista entre i y j. Es útil para consultas rápidas sobre si existe una arista, pero consume O(N^2) espacio.</p>
+
+        <pre><code># Ejemplo (orden de nodos: A,B,C,D,E)
+  A B C D E
+A 0 1 0 1 0
+B 1 0 1 0 0
+C 0 1 0 0 0
+D 1 0 0 0 1
+E 0 0 0 1 0
+        </code></pre>
+
+        <h3>Visual: misma estructura con ambas representaciones</h3>
+        <p>Usamos el mismo grafo del post anterior. La lista de adyacencia muestra vecinos por nodo; la matriz muestra conexiones por fila/columna.</p>
+
+        <svg class="diagram" viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg" aria-label="Lista y Matriz de adyacencia">
+          <rect x="10" y="10" width="320" height="120" fill="#fff" stroke="#e6eefc"/>
+          <text x="20" y="30" font-size="13" fill="#0b2b63">Lista de adyacencia</text>
+          <text x="30" y="55" font-size="12">A: B, D</text>
+          <text x="30" y="75" font-size="12">B: A, C</text>
+          <text x="30" y="95" font-size="12">C: B</text>
+          <text x="30" y="115" font-size="12">D: A, E</text>
+          <text x="30" y="135" font-size="12">E: D</text>
+
+          <rect x="360" y="10" width="340" height="120" fill="#fff" stroke="#e6eefc"/>
+          <text x="370" y="30" font-size="13" fill="#0b2b63">Matriz de adyacencia (A,B,C,D,E)</text>
+          <text x="380" y="55" font-size="12">0 1 0 1 0</text>
+          <text x="380" y="75" font-size="12">1 0 1 0 0</text>
+          <text x="380" y="95" font-size="12">0 1 0 0 0</text>
+          <text x="380" y="115" font-size="12">1 0 0 0 1</text>
+          <text x="380" y="135" font-size="12">0 0 0 1 0</text>
+        </svg>
+
+      </section>
+
+      <footer style="margin-top:32px;padding-top:16px;border-top:1px solid var(--border)">
+        <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      </footer>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Blog Técnico — Grafos</p>
+      </div>
+    </footer>
+  </body>
+</html>

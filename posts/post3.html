@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BFS y DFS</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div>
+          <h1>📊 Grafos</h1>
+          <p class="tagline">Blog Técnico — Estructuras de datos fundamentales</p>
+        </div>
+        <nav>
+          <a href="../index.html">Inicio</a>
+          <a href="post1.html">Introducción</a>
+          <a href="post2.html">Representación</a>
+          <a href="post3.html">Algoritmos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      <h1>🔍 Algoritmos Fundamentales de Recorrido: BFS y DFS</h1>
+
+      <section class="post-content">
+        <h2>Búsqueda en Amplitud (BFS)</h2>
+        <p>BFS recorre un grafo por niveles, explorando primero todos los vecinos de un vértice antes de pasar al siguiente nivel. Se implementa con una <strong>cola</strong> (queue) y es útil para encontrar caminos mínimos.</p>
+
+        <h3>Pseudocódigo:</h3>
+        <pre><code>function BFS(start):
+  visited = set()
+  queue = [start]
+  visited.add(start)
+  while queue not empty:
+    v = queue.pop(0)
+    for each neighbor u of v:
+      if u not in visited:
+        visited.add(u)
+        queue.append(u)</code></pre>
+
+        <h2>Búsqueda en Profundidad (DFS)</h2>
+        <p>DFS explora lo más profundo posible antes de retroceder. Se puede implementar recursivamente o con una pila (stack). Es útil para ciclos y componentes conectados.</p>
+
+        <h3>Pseudocódigo (recursivo):</h3>
+        <pre><code>function DFS(v, visited):
+  visited.add(v)
+  for each u in neighbors(v):
+    if u not in visited:
+      DFS(u, visited)</code></pre>
+
+        <h2>Comparación</h2>
+        <ul>
+          <li><strong>BFS:</strong> Caminos mínimos en grafos no ponderados, recorrido por niveles.</li>
+          <li><strong>DFS:</strong> Detección de ciclos, componentes conectados, orden topológico.</li>
+          <li><strong>Ambos:</strong> O(V + E) en tiempo y O(V) en espacio.</li>
+        </ul>
+
+        <h2>Ejemplo Práctico</h2>
+        <p>En el grafo (A-B-C, A-D, B-D, B-E) desde A:</p>
+        <ul>
+          <li><strong>BFS:</strong> orden = [A, B, D, C, E]</li>
+          <li><strong>DFS:</strong> orden = [A, B, C, D, E] o similar</li>
+        </ul>
+
+      </section>
+
+      <footer style="margin-top:32px;padding-top:16px;border-top:1px solid var(--border)">
+        <a href="../index.html" style="color:var(--primary);text-decoration:none;font-weight:600">← Volver al inicio</a>
+      </footer>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Blog Técnico — Grafos</p>
+      </div>
+    </footer>
+  </body>
+</html>
